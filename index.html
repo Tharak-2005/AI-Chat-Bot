@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 AI Chatbot - [Your Name]</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-robot"></i> AI Assistant</h1>
+            <p>Powered by Google Gemini API</p>
+        </header>
+        
+        <div class="chat-container">
+            <div class="chat-box" id="chatBox">
+                <!-- Messages appear here -->
+                <div class="message bot">
+                    <div class="avatar">🤖</div>
+                    <div class="text">Hello! I'm your AI assistant. How can I help you today?</div>
+                </div>
+            </div>
+            
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+                <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+                <button id="clearBtn"><i class="fas fa-trash"></i></button>
+            </div>
+            
+            <div class="features">
+                <button class="feature-btn" data-prompt="Explain machine learning in simple terms">
+                    <i class="fas fa-brain"></i> ML Explanation
+                </button>
+                <button class="feature-btn" data-prompt="Write a Python function to reverse a string">
+                    <i class="fas fa-code"></i> Code Help
+                </button>
+                <button class="feature-btn" data-prompt="Give me study tips for finals">
+                    <i class="fas fa-graduation-cap"></i> Study Tips
+                </button>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Built with ❤️ by [Your Name] | <span id="responseTime">Response time: --</span></p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
